@@ -1,0 +1,5 @@
+C:\Users\hasse\OneDrive\Documents\git\AdventOfCode25\obj\Debug\net7.0\AdventOfCode25.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hasse\OneDrive\Documents\git\AdventOfCode25\obj\Debug\net7.0\AdventOfCode25.AssemblyInfoInputs.cache
+C:\Users\hasse\OneDrive\Documents\git\AdventOfCode25\obj\Debug\net7.0\AdventOfCode25.AssemblyInfo.cs
+C:\Users\hasse\OneDrive\Documents\git\AdventOfCode25\obj\Debug\net7.0\AdventOfCode25.csproj.CoreCompileInputs.cache
+C:\Users\hasse\OneDrive\Documents\git\AdventOfCode25\obj\Debug\net7.0\AdventOfCode25.sourcelink.json
